@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Defaults for crawlers that don't run JS. Live values come from Admin → Website Settings. -->
+    <title>Surya Pratap Singh Solanki | Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Surya Pratap Singh Solanki, a MERN stack developer building responsive interfaces and scalable REST APIs." />
+    <meta name="theme-color" content="#7c3aed" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Surya Pratap Singh Solanki | Full Stack Developer" />
+    <meta property="og:description" content="MERN stack developer portfolio: projects, skills, education and contact." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <script>
+      // Apply the saved theme before paint to avoid a light/dark flash.
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches && localStorage.getItem('theme-default') === 'system'))
+          document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="font-poppins">
+    <noscript>This portfolio needs JavaScript enabled.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
